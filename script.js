@@ -53,27 +53,6 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    // --- Аккордеон в секции "Услуги" ---
-    const detailsButtons = document.querySelectorAll('.details-btn');
-    detailsButtons.forEach(button => {
-        button.addEventListener('click', () => {
-            const content = button.nextElementSibling;
-            const isActive = content.classList.contains('active');
-
-            // Закрываем все открытые аккордеоны
-            document.querySelectorAll('.details-content.active').forEach(activeContent => {
-                activeContent.classList.remove('active');
-                activeContent.style.maxHeight = 0;
-            });
-
-            // Открываем текущий, если он был закрыт
-            if (!isActive) {
-                content.classList.add('active');
-                content.style.maxHeight = content.scrollHeight + 'px';
-            }
-        });
-    });
-
     // --- Фильтр портфолио ---
     const filterButtons = document.querySelectorAll('.tag-btn');
     const portfolioCards = document.querySelectorAll('.portfolio-card');
