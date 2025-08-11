@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Михаил Ламыкин — Веб-разработчик</title>
+    <meta name="description" content="Разрабатываю современные вебсайты, Android-приложения, Telegram-ботов и автоматизацию бизнес-процессов. Под ключ — от идеи до поддержки.">
+    <meta name="keywords" content="веб-разработчик, программист, создание сайтов, telegram-боты, android-приложения, автоматизация, n8n">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Михаил Ламыкин — Веб-разработчик">
+    <meta property="og:description" content="Разрабатываю современные вебсайты, Android-приложения, Telegram-ботов и автоматизацию бизнес-процессов.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/images/og-image.svg">
+    <meta property="og:url" content="">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container">
+            <a href="#" class="logo">Михаил Ламыкин</a>
+            <nav>
+                <ul>
+                    <li><a href="#hero">Главная</a></li>
+                    <li><a href="#services">Услуги</a></li>
+                    <li><a href="#process">Процесс</a></li>
+                    <li><a href="#portfolio">Портфолио</a></li>
+                    <li><a href="#about">Обо мне</a></li>
+                    <li><a href="#contact">Контакты</a></li>
+                </ul>
+            </nav>
+            <button id="theme-toggle">
+                <img src="assets/icons/sun.svg" alt="Light mode" class="sun-icon">
+                <img src="assets/icons/moon.svg" alt="Dark mode" class="moon-icon">
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <div class="container">
+                <h1>Михаил Ламыкин</h1>
+                <p class="subtitle">Вебсайты, боты, автоматизация и мобильные приложения</p>
+                <p class="description">
+                    Разрабатываю современные вебсайты, Android-приложения, Telegram-ботов и автоматизацию бизнес-процессов.
+                    Под ключ — от идеи до поддержки. Объясняю простым языком и всегда на связи.
+                </p>
+                <div class="cta-buttons">
+                    <a href="#" class="btn btn-primary" id="telegram-link-main">Написать в Telegram</a>
+                    <a href="#portfolio" class="btn btn-secondary">Портфолио ↓</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="services-section">
+            <div class="container">
+                <h2>Услуги</h2>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <img src="assets/icons/web.svg" alt="Иконка вебсайта" class="service-icon">
+                        <h3>Вебсайты</h3>
+                        <p>Лендинги, корпоративные сайты, аналитика и формы.</p>
+                        <button class="details-btn">Подробнее</button>
+                        <div class="details-content">
+                            <p>Создание современных и адаптивных сайтов с нуля. Интеграция с CRM, подключение аналитики и настройка форм для сбора заявок.</p>
+                        </div>
+                    </div>
+                    <div class="service-card">
+                        <img src="assets/icons/android.svg" alt="Иконка Android" class="service-icon">
+                        <h3>Android-приложения</h3>
+                        <p>Дизайн, публикация в Google Play, интеграции.</p>
+                        <button class="details-btn">Подробнее</button>
+                        <div class="details-content">
+                            <p>Разработка нативных Android-приложений и виджетов. Проектирование интерфейса, публикация в Google Play и дальнейшая поддержка.</p>
+                        </div>
+                    </div>
+                    <div class="service-card">
+                        <img src="assets/icons/telegram.svg" alt="Иконка Telegram" class="service-icon">
+                        <h3>Telegram-боты</h3>
+                        <p>Заявки, уведомления, CRM-интеграции.</p>
+                        <button class="details-btn">Подробнее</button>
+                        <div class="details-content">
+                           <p>Автоматизация коммуникации с клиентами через Telegram. Боты для приёма заявок, отправки уведомлений и интеграции с вашей CRM-системой.</p>
+                        </div>
+                    </div>
+                    <div class="service-card">
+                        <img src="assets/icons/n8n.svg" alt="Иконка n8n" class="service-icon">
+                        <h3>Автоматизация (n8n)</h3>
+                        <p>Интеграции, обработка данных, отчёты, обучение.</p>
+                        <button class="details-btn">Подробнее</button>
+                        <div class="details-content">
+                            <p>Настройка интеграций между различными сервисами (API), автоматическая обработка данных и генерация отчётов с помощью платформы n8n. Провожу обучение.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="process" class="process-section">
+            <div class="container">
+                <h2>Как проходит работа</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-step">1</div>
+                        <h3>Связь и обсуждение</h3>
+                        <p>Связываемся в Telegram, где вы описываете задачу и цели проекта.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-step">2</div>
+                        <h3>Детали и стоимость</h3>
+                        <p>Я задаю уточняющие вопросы, предлагаю решение и оцениваю стоимость.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-step">3</div>
+                        <h3>Реализация и доработки</h3>
+                        <p>Разрабатываю проект, показываю промежуточные результаты и вношу правки.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-step">4</div>
+                        <h3>Запуск и поддержка</h3>
+                        <p>Финальный запуск проекта и дальнейшая поддержка по необходимости.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="portfolio" class="portfolio-section">
+            <div class="container">
+                <h2>Портфолио</h2>
+                <div class="filter-tags">
+                    <button class="tag-btn active" data-filter="all">Все</button>
+                    <button class="tag-btn" data-filter="website">Вебсайты</button>
+                    <button class="tag-btn" data-filter="bot">Боты</button>
+                    <button class="tag-btn" data-filter="android">Android</button>
+                </div>
+                <div class="portfolio-grid">
+                    <div class="portfolio-card" data-tags="website">
+                        <img src="assets/images/placeholder.svg" alt="Проект 1">
+                        <h3>Название проекта 1</h3>
+                        <p>Краткое описание проекта. Лендинг для компании X.</p>
+                        <div class="card-tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+                    </div>
+                    <div class="portfolio-card" data-tags="bot">
+                        <img src="assets/images/placeholder.svg" alt="Проект 2">
+                        <h3>Название проекта 2</h3>
+                        <p>Краткое описание проекта. Telegram-бот для Y.</p>
+                        <div class="card-tags"><span>Python</span><span>Aiogram</span></div>
+                    </div>
+                    <div class="portfolio-card" data-tags="android">
+                        <img src="assets/images/placeholder.svg" alt="Проект 3">
+                        <h3>Название проекта 3</h3>
+                        <p>Краткое описание проекта. Android-приложение.</p>
+                        <div class="card-tags"><span>Kotlin</span><span>Android SDK</span></div>
+                    </div>
+                    <div class="portfolio-card" data-tags="website">
+                        <img src="assets/images/placeholder.svg" alt="Проект 4">
+                        <h3>Название проекта 4</h3>
+                        <p>Краткое описание проекта. Корпоративный сайт.</p>
+                        <div class="card-tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+                    </div>
+                    <div class="portfolio-card" data-tags="bot, website">
+                        <img src="assets/images/placeholder.svg" alt="Проект 5">
+                        <h3>Название проекта 5</h3>
+                        <p>Краткое описание проекта. Интеграция бота и сайта.</p>
+                        <div class="card-tags"><span>Python</span><span>JS</span></div>
+                    </div>
+                    <div class="portfolio-card" data-tags="android">
+                        <img src="assets/images/placeholder.svg" alt="Проект 6">
+                        <h3>Название проекта 6</h3>
+                        <p>Краткое описание проекта. Виджет для Android.</p>
+                        <div class="card-tags"><span>Kotlin</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section">
+            <div class="container">
+                <h2>Обо мне</h2>
+                <div class="about-content">
+                    <img src="assets/images/about-placeholder.svg" alt="Михаил Ламыкин" class="about-photo">
+                    <ul>
+                        <li><span class="highlight">Ответственность:</span> Соблюдаю сроки и договорённости.</li>
+                        <li><span class="highlight">Понятные объяснения:</span> Говорю на языке клиента, без сложного жаргона.</li>
+                        <li><span class="highlight">Поддержка после запуска:</span> Не бросаю проекты и помогаю с развитием.</li>
+                        <li><span class="highlight">Индивидуальный подход:</span> Вникаю в бизнес-задачи и предлагаю оптимальные решения.</li>
+                        <li><span class="highlight">Всегда на связи:</span> Быстро отвечаю в Telegram и держу в курсе процесса.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <h2>Контакты</h2>
+                <p>Готовы обсудить ваш проект? Свяжитесь со мной.</p>
+                <div class="contact-buttons">
+                    <a href="#" class="btn btn-primary" id="telegram-link-footer">Написать в Telegram</a>
+                </div>
+                <div class="contact-details">
+                    <p>Email: <a href="#" id="email-link">...</a></p>
+                    <div class="social-links">
+                        <a href="#" target="_blank"><img src="assets/icons/github.svg" alt="GitHub"></a>
+                        <a href="#" target="_blank"><img src="assets/icons/linkedin.svg" alt="LinkedIn"></a>
+                    </div>
+                </div>
+                <form id="contact-form">
+                    <h3>Или оставьте заявку:</h3>
+                    <input type="text" name="name" placeholder="Ваше имя" required>
+                    <input type="email" name="email" placeholder="Ваш Email" required>
+                    <textarea name="message" placeholder="Кратко опишите задачу" required></textarea>
+                    <button type="submit" class="btn">Отправить</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Михаил Ламыкин. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <button id="scroll-to-top">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
